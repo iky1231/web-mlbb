@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Info MLBB</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#0f172a;color:#e5e7eb}
+    header{background:#111827;padding:16px;text-align:center}
+    header h1{margin:0;font-size:22px}
+    nav{display:flex;gap:12px;justify-content:center;margin-top:8px}
+    nav a{color:#93c5fd;text-decoration:none;font-size:14px}
+    .container{max-width:900px;margin:20px auto;padding:0 16px}
+    .card{background:#111827;border-radius:12px;padding:16px;margin-bottom:16px;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+    h2{margin-top:0;font-size:18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    .hero{background:#020617;border-radius:10px;padding:12px}
+    .badge{display:inline-block;background:#22c55e;color:#022c22;padding:3px 8px;border-radius:999px;font-size:11px}
+    footer{text-align:center;font-size:12px;opacity:.7;padding:20px}
+    .note{font-size:13px;opacity:.9}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mobile Legends: Bang Bang</h1>
+    <nav>
+      <a href="#tentang">Tentang</a>
+      <a href="#hero">Hero</a>
+      <a href="#tips">Tips</a>
+    </nav>
+  </header>  <div class="container">
+    <section id="tentang" class="card">
+      <h2>Tentang MLBB</h2>
+      <p class="note">MLBB adalah game MOBA 5v5. Tujuan utama: menghancurkan base lawan dengan kerja tim.</p>
+    </section><section id="hero" class="card">
+  <h2>Hero Populer</h2>
+  <div class="grid">
+    <div class="hero">
+      <span class="badge">Marksman</span>
+      <h3>Clint</h3>
+      <p>Damage jarak jauh tinggi, kuat di late game.</p>
+    </div>
+    <div class="hero">
+      <span class="badge">Mage</span>
+      <h3>Valentina</h3>
+      <p>Serbaguna, bisa mencuri ultimate lawan.</p>
+    </div>
+    <div class="hero">
+      <span class="badge">Tank</span>
+      <h3>Tigreal</h3>
+      <p>Inisiasi kuat untuk team fight.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tips" class="card">
+  <h2>Tips Main</h2>
+  <ul>
+    <li>Pahami role dan rotasi map</li>
+    <li>Gunakan build item yang tepat</li>
+    <li>Komunikasi dengan tim</li>
+  </ul>
+</section>
+
+  </div>  <footer>
+    Web info MLBB (Latihan) • Tidak resmi • © 2026
+  </footer>
+</body>
+</html>
